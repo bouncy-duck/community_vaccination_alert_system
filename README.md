@@ -148,4 +148,4 @@ Simulates a district with excellent retention and infrastructure.
 ---
 
 ## 🛡️ License & Ethics
-This is a research prototype developed by Ananya Singh. It adopts a regional, district-level data model to avoid the legal complexities of handling individual Patient Health Information (PHI), making it suitable for scalable public health deployment.
+This is a research prototype developed by Ananya Singh and Vinayak Singh. It adopts a regional, district-level data model to avoid the legal complexities of handling individual Patient Health Information (PHI), making it suitable for scalable public health deployment.
